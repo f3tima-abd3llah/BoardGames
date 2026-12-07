@@ -1,21 +1,10 @@
 #include "BoardGame_Framework.h"
-#include "XO_Game.h"
 #include "NumericalXO.h"
 #include "Memory_TicTacToe.h"
 
 #include <iostream>
 #include <limits>
 #include <memory>
-
-// ---------- Classic X-O ----------
-void play_xo() {
-    auto ui = std::make_shared<XOConsoleUI>();
-    auto board = std::make_shared<XOBoard>();
-    auto players = ui->setup_players();   // Human / Random chosen here
-
-    bgf::GameEngine<char> game(board, players, ui);
-    game.run();
-}
 
 // ---------- Numerical Tic-Tac-Toe (Game 9 - Hagar) ----------
 void play_numerical() {
@@ -43,10 +32,9 @@ int main() {
         std::cout << "\n==============================\n"
                   << "   FCAI Board Games Menu\n"
                   << "==============================\n"
-                  << "1. Classic X-O\n"
-                  << "2. Numerical Tic-Tac-Toe (Game 9)\n"
-                  << "3. Memory Tic-Tac-Toe (Game 13)\n"
-                  << "4. Exit\n"
+                  << "1. Numerical Tic-Tac-Toe (Game 9)\n"
+                  << "2. Memory Tic-Tac-Toe (Game 13)\n"
+                  << "3. Exit\n"
                   << "Choose a game: ";
 
         int choice;
@@ -59,15 +47,12 @@ int main() {
         }
 
         if (choice == 1) {
-            play_xo();
-        }
-        else if (choice == 2) {
             play_numerical();
         }
-        else if (choice == 3) {
+        else if (choice == 2) {
             play_memory();
         }
-        else if (choice == 4) {
+        else if (choice == 3) {
             std::cout << "Goodbye!\n";
             return 0;
         }
