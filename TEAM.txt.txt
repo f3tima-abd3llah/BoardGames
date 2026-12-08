@@ -1,0 +1,20 @@
+TEAM MEMBERS AND WORK DISTRIBUTION
+
+ID1: 20250462
+NAME1: Fatma Elzahraa Abdullah Yasser
+WORK: Main menu implementation and integration of the two group games into the unified menu.
+
+ID2: 20251157
+NAME2: Rawda Essam Rabea
+WORK: Game 13 - Memory Tic-Tac-Toe, including implementation of the header (.h) and source (.cpp) files.
+
+ID3: 20251465
+NAME3: Hager Adel Abdullah
+WORK: Game 9 - Numerical Tic-Tac-Toe, including implementation of the header (.h) and source (.cpp) files.
+
+ID4: 20251525
+NAME4: Omar Emad Atef Younes
+WORK: Framework study and UML tasks, testing the games and the unified menu, and checking the final integration.
+
+GitHub Repository:
+https://github.com/f3tima-abd3llah/BoardGames
